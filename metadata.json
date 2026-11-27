@@ -1,0 +1,6 @@
+{
+  "name": "MUSIQ",
+  "description": "MUSIQ — Your World. Your Music. Global music streaming platform and local audio player.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
